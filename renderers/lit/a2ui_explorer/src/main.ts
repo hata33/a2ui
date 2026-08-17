@@ -14,4 +14,8 @@
  * limitations under the License.
  */
 
+import {setDefaultMarkdownRenderer} from '@a2ui/web_core/v0_9';
+import {renderMarkdown} from '@a2ui/markdown-it';
 import './local-gallery.js';
+
+setDefaultMarkdownRenderer(renderMarkdown);
