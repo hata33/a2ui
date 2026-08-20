@@ -34,8 +34,8 @@ import {
 } from './operations.js';
 
 import {ProtocolVersion, VersionAdapter} from './adapters/base.js';
-import {RendererCapabilities} from '../v1_0/schema/index.js';
 import {ValidationConfig, STRICT_VALIDATION, RELAXED_VALIDATION} from '../validating/validator.js';
+import {RendererCapabilities} from '../v1_0/schema/index.js';
 import {
   getComponentReferences,
   validateRecursionAndPaths,
